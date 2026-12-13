@@ -8,26 +8,26 @@ rapport
 
 └── mandat +
 
-    ├── @num
+           ├── @num
     
-    ├── @date
+           ├── @date
     
-    ├── @montant
+          ├── @montant
+      
+          ├── @etat
     
-    ├── @etat
+          ├── expediteur
     
-    ├── expediteur
+                │   ├── @cin
+                │   ├── @nom
+                │   ├── @prenom
+                │   └── @ville
     
-    │   ├── @cin
-    │   ├── @nom
-    │   ├── @prenom
-    │   └── @ville
-    
-    └── destinataire
-        ├── @cin
-        ├── @nom
-        ├── @prenom
-        └── @ville
+          └── destinataire
+                   ├── @cin
+                   ├── @nom
+                   ├── @prenom
+                   └── @ville
 
 
 
